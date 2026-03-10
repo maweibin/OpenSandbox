@@ -10,6 +10,7 @@
 - `tests/`: Cross-component/E2E tests (`tests/python/`, `tests/java/`).
 - `docs/`, `oseps/`, `scripts/`: Docs, proposals, and automation scripts.
 
+
 ## Build, Test, and Development Commands
 - Server (Python):
   - `cd server && uv sync` installs deps.
